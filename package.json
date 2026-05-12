@@ -1,0 +1,11 @@
+{
+  "name": "viral-video-digest",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx trigger.dev@latest dev"
+  },
+  "dependencies": {
+    "@trigger.dev/sdk": "4.4.5"
+  }
+}
